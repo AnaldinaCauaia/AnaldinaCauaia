@@ -1,16 +1,1 @@
-Hi, I'm Analdina Cauaia .I discovered my passion for technology in my 30s and decided to pursue a career in IT.  
-Now I’m growing as a Data Analyst, with a strong interest in deep learning and reproducible workflows.
-
-Skills
-Python & data visualization
-Workflow reproducibility & troubleshooting
-Growing skills in SQL
-
-What You'll Find Here 
-My repositories include assignments, experiments, and projects that reflect my learning journey in data analysis. 
-They are designed to be clear, reproducible, and easy to follow.
-
-Learning Goals
-Deep learning techniques
-Advanced SQL
-Building scalable analysis pipelines
+Hi, I'm Analdina Cauaia. I discovered my passion for technology in my 30s and decided to pursue a career in IT, and I am now growing as a Data Analyst with a strong interest in deep learning and reproducible workflows. My skills include Python, data visualization, workflow reproducibility, and troubleshooting, while I am continuing to develop my SQL abilities. My repositories showcase assignments, experiments, and projects that reflect my learning journey in data analysis, designed to be clear, reproducible, and easy to follow. I am focused on expanding my knowledge of deep learning techniques, advancing my SQL skills, and building scalable analysis pipelines.
